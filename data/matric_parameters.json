@@ -1,0 +1,13 @@
+{
+  "seed_mode": "group_sum_last_two_digits",
+  "seed_member_name": "Lim Chin Jiek",
+  "member_matrics": {
+    "Lim Chin Jiek": "24304094",
+    "Gabriel Gan Heng Qing": "24304331",
+    "Chiew Yee Fan": "25100545",
+    "Aly Irwanshah Bin Azman": "24304970",
+    "Muhammad Yusri Bin Epiyusra": "24304694"
+  },
+  "defect_density_benchmark_per_kloc": 1.0,
+  "target_release_size_kloc": 12.0
+}

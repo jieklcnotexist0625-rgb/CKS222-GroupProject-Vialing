@@ -1,0 +1,9 @@
+source_id,title,publisher,url,date_published,date_accessed,evidence_type,supports_pa,verbatim_excerpt_or_fact,confidence,notes
+S01,Vialing SaaS campus management system,Vialing,https://www.vialing.com/,n.d.,2026-12-25,Official vendor website,REQM; OPD (context only),"Vendor describes higher-ed data silos, duplicate entry, reconciliation bottlenecks, spreadsheets and staff-memory governance as customer problems solved by SkyCMS; cites 40-60% admin turnaround reduction, 25-40% collection improvement, >70% automation, >90% regulation alignment as vendor claims.",MEDIUM for domain context / LOW for internal dev process,Verified in Report 1. Use as SkyCMS domain/regulatory context; do NOT cite alone as proof of Vialing internal dev process ratings.
+S02,VIALING | LinkedIn,LinkedIn (Vialing company page),https://www.linkedin.com/company/vialing,n.d. (page live; accessed 2026-12-25),2026-12-25,Official corporate social profile,OPD; MA (scale context only),"Company profile tagline 'Campus Management Made Easy'; search snippet states 'Backed by over 70 higher education implementations' (verify directly on page and screenshot before quoting).",MEDIUM,Scale context (>70 higher education implementations if confirmed on page). Screenshot full profile sections About/Jobs/Posts.
+S03,,,,,2026-12-25,Job posting (fill after search),,,"Search LinkedIn Jobs / JobStreet / Hiredly for Vialing software engineer, developer, QA engineer, DevOps, data analyst roles; extract tech stack, Agile/Scrum, Git, CI/CD, code review, testing responsibilities verbatim.",,Replace blank fields on your branch.
+S04,,,,,2026-12-25,Job posting (fill after search),,,,, 
+S05,,,,,2026-12-25,Security / PDPA / compliance page (if found),,,,, 
+S06,,,,,2026-12-25,Case study or implementation press release (if found),,,,,
+S07,,,,,2026-12-25,Product / user documentation or release notes (if found),,,,,
+S08,,,,,2026-12-25,Other public source (news interview, founder talk, etc.),,,,,

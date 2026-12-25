@@ -1,0 +1,7 @@
+﻿sprint,planned_sp,completed_sp,defects_found,defects_escaped,kloc
+S1,30,24,14,4,1.6
+S2,30,26,15,3,1.8
+S3,32,28,13,3,2.0
+S4,32,29,12,2,1.9
+S5,34,30,12,2,2.1
+S6,34,31,11,2,2.0
