@@ -1,0 +1,11 @@
+pa_id,pa_name,current_capability_level,target_capability_level,capability_gap,attribute_ratings,confidence,source_ids
+CM,Configuration Management,0 / Partial,2,N/A,PA 1.1=P; PA 2.1=P; PA 2.2=P; PA 3.1=N/A,LOW,S06;S04
+MA,Measurement and Analysis,0 / Partial,2,N/A,PA 1.1=N; PA 2.1=N/A; PA 2.2=N/A; PA 3.1=N/A,LOW,S04
+OPD,Organizational Process Definition,0 / Partial,3,N/A,PA 1.1=P; PA 2.1=N/A; PA 2.2=N/A; PA 3.1=P,LOW,S04;S01
+OT,Organizational Training,UNASSESSED,3,N/A,PA 1.1=N/A; PA 2.1=N/A; PA 2.2=N/A; PA 3.1=N/A,LOW,S01;S04
+PMC,Project Monitoring and Control,0 / Partial,2,N/A,PA 1.1=P; PA 2.1=N/A; PA 2.2=N/A; PA 3.1=N/A,LOW,S06
+PP,Project Planning,0 / Partial,2,N/A,PA 1.1=P; PA 2.1=N/A; PA 2.2=N/A; PA 3.1=N/A,LOW,S06;S07
+PPQA,Process and Product Quality Assurance,Level 1,2,1 level(s),PA 1.1=L; PA 2.1=P; PA 2.2=P; PA 3.1=N/A,MEDIUM,S03;S06;S07
+REQM,Requirements Management,Level 1,2,1 level(s),PA 1.1=L; PA 2.1=P; PA 2.2=P; PA 3.1=N/A,MEDIUM,S03;S06;S07
+VAL,Validation,0 / Partial,2,N/A,PA 1.1=P; PA 2.1=N/A; PA 2.2=N/A; PA 3.1=N/A,MEDIUM,S03
+VER,Verification,Level 1,2,1 level(s),PA 1.1=L; PA 2.1=P; PA 2.2=N/A; PA 3.1=N/A,MEDIUM,S03;S06;S07
