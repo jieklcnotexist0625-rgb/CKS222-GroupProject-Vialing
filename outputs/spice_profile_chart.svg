@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="560" viewBox="0 0 900 560" font-family="Arial, sans-serif">
+<rect width="900" height="560" fill="#ffffff"/>
+<text x="450" y="28" text-anchor="middle" font-size="17" font-weight="bold">Process Capability Profile: Current vs Target Capability Level</text>
+<rect x="600" y="14" width="14" height="14" fill="#2563eb"/><text x="620" y="26" font-size="13">Current</text>
+<rect x="700" y="14" width="14" height="14" fill="#f59e0b"/><text x="720" y="26" font-size="13">Target</text>
+<line x1="230" y1="42" x2="230" y2="525" stroke="#e5e7eb"/>
+<text x="230" y="545" text-anchor="middle" font-size="12">0</text>
+<line x1="355" y1="42" x2="355" y2="525" stroke="#e5e7eb"/>
+<text x="355" y="545" text-anchor="middle" font-size="12">1</text>
+<line x1="480" y1="42" x2="480" y2="525" stroke="#e5e7eb"/>
+<text x="480" y="545" text-anchor="middle" font-size="12">2</text>
+<line x1="605" y1="42" x2="605" y2="525" stroke="#e5e7eb"/>
+<text x="605" y="545" text-anchor="middle" font-size="12">3</text>
+<line x1="730" y1="42" x2="730" y2="525" stroke="#e5e7eb"/>
+<text x="730" y="545" text-anchor="middle" font-size="12">4</text>
+<text x="220" y="75" text-anchor="end" font-size="12">CM - Configuration Mana</text>
+<rect x="230" y="55" width="0" height="16" fill="#2563eb"/>
+<rect x="230" y="73" width="250" height="16" fill="#f59e0b"/>
+<text x="488" y="81" font-size="11">0 / Partial</text>
+<text x="220" y="121" text-anchor="end" font-size="12">MA - Measurement and An</text>
+<rect x="230" y="101" width="0" height="16" fill="#2563eb"/>
+<rect x="230" y="119" width="250" height="16" fill="#f59e0b"/>
+<text x="488" y="127" font-size="11">0 / Partial</text>
+<text x="220" y="167" text-anchor="end" font-size="12">OPD - Organizational Pro</text>
+<rect x="230" y="147" width="0" height="16" fill="#2563eb"/>
+<rect x="230" y="165" width="375" height="16" fill="#f59e0b"/>
+<text x="613" y="173" font-size="11">0 / Partial</text>
+<text x="220" y="213" text-anchor="end" font-size="12">OT - Organizational Tra</text>
+<rect x="230" y="193" width="0" height="16" fill="#2563eb"/>
+<rect x="230" y="211" width="375" height="16" fill="#f59e0b"/>
+<text x="613" y="219" font-size="11">UNASSESSED</text>
+<text x="220" y="259" text-anchor="end" font-size="12">PMC - Project Monitoring</text>
+<rect x="230" y="239" width="0" height="16" fill="#2563eb"/>
+<rect x="230" y="257" width="250" height="16" fill="#f59e0b"/>
+<text x="488" y="265" font-size="11">0 / Partial</text>
+<text x="220" y="305" text-anchor="end" font-size="12">PP - Project Planning</text>
+<rect x="230" y="285" width="0" height="16" fill="#2563eb"/>
+<rect x="230" y="303" width="250" height="16" fill="#f59e0b"/>
+<text x="488" y="311" font-size="11">0 / Partial</text>
+<text x="220" y="351" text-anchor="end" font-size="12">PPQA - Process and Produc</text>
+<rect x="230" y="331" width="125" height="16" fill="#2563eb"/>
+<rect x="230" y="349" width="250" height="16" fill="#f59e0b"/>
+<text x="488" y="357" font-size="11">Level 1</text>
+<text x="220" y="397" text-anchor="end" font-size="12">REQM - Requirements Manag</text>
+<rect x="230" y="377" width="125" height="16" fill="#2563eb"/>
+<rect x="230" y="395" width="250" height="16" fill="#f59e0b"/>
+<text x="488" y="403" font-size="11">Level 1</text>
+<text x="220" y="443" text-anchor="end" font-size="12">VAL - Validation</text>
+<rect x="230" y="423" width="0" height="16" fill="#2563eb"/>
+<rect x="230" y="441" width="250" height="16" fill="#f59e0b"/>
+<text x="488" y="449" font-size="11">0 / Partial</text>
+<text x="220" y="489" text-anchor="end" font-size="12">VER - Verification</text>
+<rect x="230" y="469" width="125" height="16" fill="#2563eb"/>
+<rect x="230" y="487" width="250" height="16" fill="#f59e0b"/>
+<text x="488" y="495" font-size="11">Level 1</text>
+</svg>
